@@ -1,4 +1,4 @@
-# 💬 Varta - Real-Time Chat Application
+# 💬 Varta - Real-Time Chat App
 Varta is a full-stack real-time chat application that allows users to communicate instantly. It is built using React, Node.js, Express, MongoDB, and Socket.IO.
 ---
 ## 🚀 Live Demo
